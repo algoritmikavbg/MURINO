@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Мурино: Операция «Новый год» — MELLSTROY</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+
+    <div id="hud" class="hidden">
+      <div class="hud-box" id="hp-box">❤️ HP: <span id="hp">100</span></div>
+      <div class="hud-box" id="quest-box">🎯 <span id="quest-text">...</span></div>
+      <div class="hud-box" id="items-box">🎁 Подарки: <span id="gifts">0</span>/<span id="gifts-total">3</span></div>
+      <div class="hud-box" id="trees-box">🎄 Ёлки: <span id="trees">0</span>/3</div>
+    </div>
+
+    <div id="dialogue" class="hidden">
+      <div id="dialogue-speaker"></div>
+      <div id="dialogue-text"></div>
+      <div id="dialogue-hint">[E] — далее</div>
+    </div>
+
+    <div id="menu">
+      <h1>МУРИНО</h1>
+      <h2>Операция «Новый год»</h2>
+      <p class="menu-sub">MELLSTROY против THE FOG</p>
+      <div class="difficulty">
+        <button class="diff-btn" data-diff="easy">🟢 Лёгкая <span>3 подарка · 1 враг</span></button>
+        <button class="diff-btn active" data-diff="normal">🟡 Нормальная <span>5 подарков · 3 врага</span></button>
+        <button class="diff-btn" data-diff="hard">🔴 Хардкор <span>7 подарков · 5 врагов</span></button>
+      </div>
+      <button id="start-btn">НАЧАТЬ ИГРУ</button>
+      <div class="menu-controls">← → — ходьба · Пробел — прыжок (двойной) · Shift — бег · E — взаимодействие</div>
+    </div>
+
+    <div id="overlay" class="hidden">
+      <h1 id="overlay-title"></h1>
+      <p id="overlay-text"></p>
+      <button id="restart-btn">В меню</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
